@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Message For You</title>
+<style>
+body{margin:0;background:#080812;color:white;font-family:Arial;text-align:center;display:grid;place-items:center;min-height:100vh}
+.box{padding:30px;max-width:500px}
+button{padding:15px 30px;border:0;border-radius:30px;background:#bb86fc;color:#080812;font-size:17px}
+video{width:100%;border-radius:15px;margin-top:20px}
+h1{font-size:32px}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>Something I want you to see ✨</h1>
+<p>I've made something for you. Take a moment.</p>
+<button onclick="document.getElementById('v').style.display='block';this.style.display='none'">Open my message</button>
+<video id="v" controls style="display:none">
+<source src="YOUR_VIDEO_LINK_HERE" type="video/mp4">
+</video>
+</div>
+</body>
+</html>
